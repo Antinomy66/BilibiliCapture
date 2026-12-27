@@ -1,0 +1,28 @@
+{
+  "manifest_version": 3,
+  "name": "BilibiliCapture",
+  "version": "0.2.3",
+  "description": "在 B 站播放器中一键保存无损 PNG 截图，可选字幕、弹幕和保存目录。",
+  "icons": {
+    "16": "icons/16.png",
+    "32": "icons/32.png",
+    "48": "icons/48.png",
+    "128": "icons/128.png"
+  },
+  "action": {
+    "default_title": "BilibiliCapture · 截图设置",
+    "default_popup": "popup.html"
+  },
+  "permissions": ["downloads", "storage"],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "content_scripts": [
+    {
+      "matches": ["https://*.bilibili.com/*"],
+      "all_frames": true,
+      "js": ["common.js", "layers.js", "content.js"],
+      "run_at": "document_idle"
+    }
+  ]
+}

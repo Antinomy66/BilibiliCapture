@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>保存位置 · BilibiliCapture</title>
+  <link rel="stylesheet" href="popup.css">
+  <script defer src="common.js"></script>
+  <script defer src="directory.js"></script>
+  <script defer src="folder.js"></script>
+</head>
+<body class="options">
+  <main>
+    <header>
+      <img src="icons/mark.svg" width="36" height="36" alt="">
+      <h1>截图保存位置</h1>
+    </header>
+    <section>
+      <p>当前文件夹</p>
+      <strong id="path">读取中…</strong>
+      <p>默认在 Edge 下载目录下创建 BilibiliCapture 文件夹。也可以选择其他文件夹，授权后截图将直接存入其中。</p>
+      <button id="choose" type="button" class="primary">选择文件夹</button>
+      <button id="authorize" type="button" hidden>重新授权</button>
+      <button id="reset" type="button" hidden>恢复默认</button>
+      <p id="status" role="status"></p>
+      <p class="error" id="error" role="alert" hidden></p>
+    </section>
+  </main>
+</body>
+</html>
